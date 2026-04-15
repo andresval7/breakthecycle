@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "BreakTheCycle",
-    "slug": "BreakTheCycle",
+    "slug": "breakthecycle",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
@@ -9,6 +9,7 @@
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
+      "bundlerIdentifier":"com.andresval7sorganization.breakthecycle",
       "supportsTablet": true
     },
     "android": {
@@ -19,7 +20,8 @@
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.andresval7sorganization.breakthecycle"
     },
     "web": {
       "output": "static",
@@ -44,6 +46,13 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "c89ebbd7-8577-4031-9573-165db9215b98"
+      }
+    },
+    "owner": "andresval7s-organization"
   }
 }

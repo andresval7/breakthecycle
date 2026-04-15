@@ -41,7 +41,7 @@ export default function CalmScreen() {
 
   return (
     <View style={styles.container}>
-      <Text style={styles.title}>Momento de Calma</Text>
+      <Text style={styles.title}>Calm break</Text>
       
       {/* EJERCICIO DE RESPIRACIÓN */}
       <View style={styles.breathingContainer}>
@@ -61,7 +61,7 @@ export default function CalmScreen() {
           }}
         >
           <Ionicons name="videocam-outline" size={24} color="white" />
-          <Text style={styles.buttonText}>Técnicas en Video</Text>
+          <Text style={styles.buttonText}>Calm techniques - Video tutorials</Text>
         </TouchableOpacity>
 
         <TouchableOpacity 
@@ -69,7 +69,7 @@ export default function CalmScreen() {
           onPress={makeCall}
         >
           <Ionicons name="call-outline" size={24} color="white" />
-          <Text style={styles.buttonText}>Llamar de Emergencia</Text>
+          <Text style={styles.buttonText}>Emergency call</Text>
         </TouchableOpacity>
       </View>
 

@@ -27,7 +27,7 @@ export default function HomeScreen() {
       
       {/* --- SECCIÓN SUPERIOR: MOOD TRACKER --- */}
       <View style={styles.moodSection}>
-        <Text style={styles.sectionTitle}>¿Cómo te sientes hoy?</Text>
+        <Text style={styles.sectionTitle}>How do you feel today?</Text>
         <View style={styles.moodContainer}>
           {moods.map((mood) => (
             <TouchableOpacity
@@ -87,7 +87,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
   },
   sectionTitle: {
-    fontSize: 20,
+    fontSize: 30,
     fontWeight: '700',
     color: '#333',
     marginBottom: 20,

@@ -13,9 +13,9 @@ export default function LoginScreen() {
 
   // Configuración de la solicitud
   const [request, response, promptAsync] = Google.useAuthRequest({
-    iosClientId: '919221415867-2emi8hgr8hok317dhprqdfcvgfq0pmtn.apps.googleusercontent.com',
-    androidClientId: 'TU_ID_ANDROID.apps.googleusercontent.com',
-    webClientId: '919221415867-5aorjq234ng42npfkvt3mtgu1lfm1b7n.apps.googleusercontent.com',
+    iosClientId: '',
+    androidClientId: '870648777413-ia5sg2jdct62bjkrqup44i336oquo2k5.apps.googleusercontent.com',
+    webClientId: '870648777413-t6qf7bbeu3c9m8k0ggf0s6qslcqglc49.apps.googleusercontent.com',
   });
 
   // Efecto para escuchar la respuesta de Google
@@ -36,14 +36,16 @@ export default function LoginScreen() {
         <View style={styles.logoContainer}>
           <Ionicons name="sparkles" size={60} color="#67C090" />
         </View>
-        <Text style={styles.title}>MindfulStudy</Text>
+        <Text style={styles.title}>Break the cycle</Text>
         <Text style={styles.subtitle}>Tu equilibrio entre estudio y calma.</Text>
       </View>
 
       <TouchableOpacity 
         style={styles.googleButton} 
         disabled={!request}
-        onPress={() => promptAsync()}
+        onPress={() => promptAsync().catch((e)=>{
+          console.error("Error al iniciar sesión",e);
+        })}
       >
         <Ionicons name="logo-google" size={24} color="white" style={{ marginRight: 10 }} />
         <Text style={styles.buttonText}>Continuar con Google</Text>
